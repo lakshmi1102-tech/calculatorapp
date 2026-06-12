@@ -1,6 +1,7 @@
 
 import 'package:app_4/Logins/Dashboard.dart';
 import 'package:app_4/sflwigets_pages.dart';
+import 'package:app_4/stlwidget_pages.dart';
 import 'package:flutter/material.dart';
 
 void main(){
@@ -11,7 +12,7 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(home:CalculatorScreen(),debugShowCheckedModeBanner: false,);
+    return MaterialApp(home:MyResume(),debugShowCheckedModeBanner: false,);
   }
 }
 

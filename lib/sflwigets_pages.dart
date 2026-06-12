@@ -155,7 +155,7 @@ class _CalculatorScreenState extends State<CalculatorScreen> {
         children: [
           /// for output//
            Container(
-            height: 80,   
+            height: 90,   
             padding: const EdgeInsets.all(18),
             alignment: Alignment.centerRight,
             child: Text(
